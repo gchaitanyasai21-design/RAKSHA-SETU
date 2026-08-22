@@ -62,7 +62,7 @@ export default function LoginPage() {
         }
 
         setTimeout(() => {
-          router.push(roleRedirects[userData.role] || '/home')
+         router.push((roleRedirects as Record<string, string>)[userData.role] || '/home')
         }, 1000)
       }
     } catch (error) {
